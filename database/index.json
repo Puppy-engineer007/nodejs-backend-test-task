@@ -1,0 +1,15 @@
+{
+    "bookings": [],
+    "events": [
+        {
+            "id": 1,
+            "name": "happy new year",
+            "total_seats": 5
+        },
+        {
+            "id": 2,
+            "name": "happy christmas",
+            "total_seats": 5
+        }
+    ]
+}
